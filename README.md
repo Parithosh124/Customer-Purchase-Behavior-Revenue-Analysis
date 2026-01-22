@@ -1,0 +1,1 @@
+This project focuses on analyzing customer shopping behavior using Python, SQL (MySQL), and Power BI.The goal is to clean and explore raw data, extract meaningful business insights, and present them through an interactive dashboard and a concise analytical report.
